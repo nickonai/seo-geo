@@ -1,0 +1,7 @@
+interface:
+  display_name: "SEO + GEO"
+  short_description: "Сайты и блоги, которые находят поисковики и нейросети"
+  default_prompt: "Используй $seo-geo, чтобы проверить этот сайт и составить план для поиска и ответов нейросетей."
+
+policy:
+  allow_implicit_invocation: true
