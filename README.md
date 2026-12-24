@@ -4,6 +4,8 @@
 
 *An agent skill for SEO and AI-search visibility (GEO), written in Russian. Covers Google, Yandex, Bing and AI assistants; works for sites in any language.*
 
+**Подробнее о скилле, ИИ-агентах и о том, как я запускаю с ними проекты, – в моём Telegram-канале: [t.me/volosyankov_nik](https://t.me/volosyankov_nik)**
+
 ## Что внутри
 
 - [`SKILL.md`](SKILL.md) — главное: порядок работы, правила, проверка перед публикацией. Агент читает его первым.
